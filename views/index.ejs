@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="body">
+    <a href="/data_list"><span class="color">🔎</span></a> 
+
+    <form class="items" action="/addstudent" method="POST">
+        <h2>Student Biodata</h2>
+        
+    <h4>Personal Information</h4>
+       <div class="row">
+       <div class="input-design">
+       <label>Fullname:</label>
+       <input type="text" name="fn" required>
+       </div>
+            
+       <div class="input-design">
+       <label>Age:</label>
+       <input type="number" name="a">
+       </div>
+       </div>
+       
+       <div class="row">
+       <div class="input-design">
+       <label>Gender:</label>
+       <input type="text" name="g">
+       </div>
+
+       <div class="input-design">
+       <label>Weight:</label>
+       <input type="text" name="w">
+       </div>
+
+
+       <div class="input-design">
+       <label>Height:</label>
+       <input type="text" name="h">
+       </div>
+       </div>
+
+       <div class="row">
+       <div class="input-design">
+       <label>Birthdate:</label>
+       <input type="date" name="bd">
+       </div>
+       
+       <div class="input-design">
+       <label>Birthplace:</label>
+       <input type="text" name="bp">
+       </div>
+       </div>
+
+       <div class="row">
+       <div class="input-design">
+       <label>Civil Status:</label>
+       <input type="text" name="cs">
+       </div>
+     
+       <div class="input-design">
+       <label>Nationality:</label>
+       <input type="text" name="n">
+       </div>
+       </div>
+
+       <div class="row">
+       <div class="input-design">
+       <label>Religion:</label>
+       <input  type="text" name="r">
+       </div>
+
+       <div class="input-design">
+       <label>Current Address:</label>
+       <input type="text" name="add">
+       </div>
+       </div>
+       
+       <div class="row">
+       <div class="input2">
+       <label>Email Address:</label>
+       <input class="input1" type="email" name="ea">
+       </div>
+    
+       <div class="input2">
+       <label>Contact Number:</label>
+       <input type="text" name="cn">
+       </div>
+       </div>
+            
+       <div class="row">
+       <div class="input2">
+       <label>Father's Full Name:</label>
+       <input type="text" name="fan">
+       </div>
+
+       <div class="input2">
+       <label>Father's Occupation:</label>
+       <input type="text" name="fo">
+       </div>
+       </div>
+
+       <div class="row">
+       <div class="input2">
+       <label>Mother's Full Name:</label>
+       <input type="text" name="mon">
+       </div>
+
+       <div class="input2">
+       <label>Mother's Occupation:</label>
+       <input type="text" name="mo">
+       </div>
+       </div>
+            
+       <div class="row">
+       <div class="input2">
+       <label>Guardian's Name:</label>
+       <input type="text" name="gn">
+       </div>
+
+       <div class="input2">
+        <label>Guardian's Contact Number:</label>
+        <input type="text" name="gc">
+       </div>
+       </div>
+
+       <h4>Educational Background</h4>
+
+
+       <div class="row">     
+       <div class="input-design">
+        <label>Elementary School Graduated:</label>
+        <input type="text" name="es">
+        </div>
+            
+        <div class="input-design" style="margin-top: 12px;">
+        <label >High School Graduated:</label>
+        <input type="text" name="hs">
+        </div>
+        
+        <div class="input-design" style="margin-top: 12px;">
+        <label>Course and Year Level:</label>
+        <input type="text" name="cy">
+        </div>
+        </div>
+
+            <input class="button" type="submit" value="Save">
+        </form>
+
+
+</body>
+</html>

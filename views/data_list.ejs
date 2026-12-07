@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> <%= title %></title>
+    <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<center>
+<body class="data_page">
+
+     <a href="/"><span class="color">📝</span></a> 
+
+    <h1>  List of Stocks </h1>
+    <table class="table_color" border="10px solid">
+        <tr>
+            <th> Student ID </th>
+            <th> Student FULLNAME </th>
+            <th> Student AGE </th>
+            <th> Student GENDER </th>
+            <th> Student BIRTHDATE </th>
+            <th> Student BIRTHPLACE </th>
+            <th> Student CIVIL STATUS </th>
+            <th> Student NATIONALITY </th>
+            <th> Student RELIGION </th>
+            <th> Student ADDRESS </th>
+            <th> Student CONTACT </th>
+            <th> Student EMAIL ADDRESS </th>
+            <th> Student FATHER NAME </th>
+            <th> Student FATHER OCCUPATION </th>
+            <th> Student MOTHER NAME </th>
+            <th> Student MOTHER OCCUPATION </th>
+            <th> Student GUARDIAN NAME </th>
+            <th> Student GUARDIAN CONTACT </th>
+            <th> Student ELEMENTARY SCHOOL </th>
+            <th> Student HIGH SCHOOL </th>
+            <th> Student COURSE & YEAR </th>
+            <th> ACTION 1 </th>
+            <th> ACTION 2 </th>
+        </tr>
+
+        <% if(action == 'list') { %>
+        <% if(sampledata.length > 0){
+        sampledata.forEach((mydata)=>{ %>
+
+           
+                <tr>
+                    <td><span class="c"><%= mydata.id %></span></td>
+                    <td><span class="c"><%= mydata.fullname %></td>
+                    <td><span class="c"><%= mydata.age %></td>
+                    <td><span class="c"><%= mydata.gender %></td>
+                    <td><span class="c"><%= mydata.birthdate %></td>
+                    <td><span class="c"><%= mydata.birthplace %></td>
+                    <td><span class="c"><%= mydata.civilstatus %></td>
+                    <td><span class="c"><%= mydata.nationality %></td>
+                    <td><span class="c"><%= mydata.religion %></span></td>
+                    <td><span class="c"><%= mydata.address %></span></td>
+                    <td><span class="c"><%= mydata.contact %></span></td>
+                    <td><span class="c"><%= mydata.email %></span></td>
+                    <td><span class="c"><%= mydata.fathername %></span></td>
+                    <td><span class="c"><%= mydata.fatheroccupation %></span></td>
+                    <td><span class="c"><%= mydata.mothername %></span></td>
+                    <td><span class="c"><%= mydata.motheroccupation %></span></td>
+                    <td><span class="c"><%= mydata.guardianname %></span></td>
+                    <td><span class="c"><%= mydata.guardiancontact %></span></td>
+                    <td><span class="c"><%= mydata.elemschool %></span></td>
+                    <td><span class="c"><%= mydata.highschool %></td>
+                    <td><span class="c"><%= mydata.courseyear %></td>
+                    
+
+                    
+                    <td> <a href="/delete/<%= mydata.id %>"
+                    onclick="return confirm('Do you want to Remove <%= mydata.fullname %>?')">
+                    ❌</a> </td>
+
+                    <td> <a href="/update/<%= mydata.id %>"
+                    onclick="return confirm('Do you want to Update <%= mydata.fullname %>?')">
+                    🔄</a> </td>
+
+                </tr>
+                
+        <% });  }  }  %>
+
+            
+
+
+    </table>
+
+
+
+</body>
+</center>
+</html>
+

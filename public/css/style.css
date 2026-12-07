@@ -64,7 +64,8 @@ input{
 
 .input2{
     padding: 1px;
-    width: 100%
+    width: 100%;
+    margin-left: 10%;
 }
 
 .button{
